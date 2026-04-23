@@ -1,0 +1,22 @@
+<svg width="800" height="900" viewBox="0 0 800 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="900" rx="40" fill="#F8FAFC"/>
+<rect x="32" y="32" width="736" height="836" rx="36" fill="white" stroke="#E2E8F0" stroke-width="2"/>
+<text x="60" y="82" font-family="Inter, Arial" font-size="28" font-weight="700" fill="#0F172A">Obrika — Home</text>
+<rect x="56" y="110" width="688" height="160" rx="30" fill="#0F172A"/>
+<rect x="84" y="190" width="180" height="34" rx="12" fill="#0EA5A4"/>
+<rect x="56" y="300" width="688" height="136" rx="26" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+<text x="84" y="342" font-family="Inter, Arial" font-size="22" font-weight="700" fill="#0F172A">Urgencia ahora</text>
+<rect x="84" y="362" width="240" height="16" rx="8" fill="#CBD5E1"/>
+<rect x="84" y="392" width="520" height="16" rx="8" fill="#E2E8F0"/>
+<rect x="590" y="388" width="120" height="32" rx="12" fill="#0EA5A4"/>
+<rect x="56" y="460" width="688" height="136" rx="26" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+<text x="84" y="502" font-family="Inter, Arial" font-size="22" font-weight="700" fill="#0F172A">Quiero cotizar</text>
+<rect x="84" y="522" width="240" height="16" rx="8" fill="#CBD5E1"/>
+<rect x="84" y="552" width="520" height="16" rx="8" fill="#E2E8F0"/>
+<rect x="590" y="548" width="120" height="32" rx="12" fill="#0EA5A4"/>
+<rect x="56" y="620" width="688" height="136" rx="26" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+<text x="84" y="662" font-family="Inter, Arial" font-size="22" font-weight="700" fill="#0F172A">Servicios recientes</text>
+<rect x="84" y="682" width="240" height="16" rx="8" fill="#CBD5E1"/>
+<rect x="84" y="712" width="520" height="16" rx="8" fill="#E2E8F0"/>
+<rect x="590" y="708" width="120" height="32" rx="12" fill="#0EA5A4"/>
+</svg>

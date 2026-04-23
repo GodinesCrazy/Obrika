@@ -1,0 +1,25 @@
+{
+  "name": "obrika-monorepo",
+  "private": true,
+  "packageManager": "pnpm@10.11.0",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "lint": "turbo lint",
+    "test": "turbo test",
+    "typecheck": "turbo typecheck",
+    "format": "prettier --write .",
+    "bootstrap": "pnpm install",
+    "codex:phase:1": "echo Run prompts/01_REPO_BOOTSTRAP.md in Codex",
+    "codex:phase:2": "echo Run prompts/02_DESIGN_SYSTEM_AND_BRAND.md in Codex",
+    "codex:phase:3": "echo Run prompts/03_DATABASE_AND_DOMAIN_MODEL.md in Codex"
+  },
+  "devDependencies": {
+    "prettier": "^3.5.3",
+    "turbo": "^2.5.0",
+    "typescript": "^5.8.3"
+  }
+}
