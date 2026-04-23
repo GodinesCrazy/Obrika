@@ -1,0 +1,25 @@
+{
+  "name": "@obrika/config",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "lint": "eslint src/",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@obrika/eslint-config": "workspace:*",
+    "@obrika/tsconfig": "workspace:*",
+    "@types/node": "^22.14.0",
+    "eslint": "^9.25.0",
+    "typescript": "^5.8.3"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "extends": "@obrika/tsconfig/node",
+  "compilerOptions": {
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"],
+      "@obrika/domain": ["../../packages/domain/src"],
+      "@obrika/types": ["../../packages/types/src"],
+      "@obrika/utils": ["../../packages/utils/src"]
+    }
+  },
+  "include": ["src/**/*.ts"],
+  "exclude": ["node_modules", "dist"]
+}

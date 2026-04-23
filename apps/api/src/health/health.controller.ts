@@ -1,0 +1,22 @@
+import { Controller, Get } from "@nestjs/common";
+
+@Controller("health")
+export class HealthController {
+  @Get()
+  check(): { status: string; timestamp: string } {
+    return {
+      status: "ok",
+      timestamp: new Date().toISOString(),
+    };
+  }
+
+  @Get("ready")
+  readiness(): { ready: boolean } {
+    return { ready: true };
+  }
+
+  @Get("live")
+  liveness(): { alive: boolean } {
+    return { alive: true };
+  }
+}

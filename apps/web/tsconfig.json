@@ -1,0 +1,31 @@
+{
+  "extends": "@obrika/tsconfig/next",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": [
+        "./src/*"
+      ],
+      "@obrika/ui": [
+        "../../packages/ui/src"
+      ],
+      "@obrika/types": [
+        "../../packages/types/src"
+      ],
+      "@obrika/utils": [
+        "../../packages/utils/src"
+      ]
+    },
+    "allowJs": true,
+    "noEmit": true
+  },
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "@obrika/tsconfig",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "main": "./base.json",
+  "types": "./base.json",
+  "files": [
+    "*.json"
+  ],
+  "exports": {
+    ".": "./base.json",
+    "./base": "./base.json",
+    "./next": "./next.json",
+    "./node": "./node.json",
+    "./react": "./react.json"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "@obrika/ui",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./components": {
+      "types": "./dist/components/index.d.ts",
+      "default": "./dist/components/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "lint": "eslint src/",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@obrika/types": "workspace:*",
+    "@obrika/utils": "workspace:*"
+  },
+  "devDependencies": {
+    "@obrika/eslint-config": "workspace:*",
+    "@obrika/tsconfig": "workspace:*",
+    "@types/react": "^19.1.0",
+    "eslint": "^9.25.0",
+    "react": "^19.1.0",
+    "typescript": "^5.8.3"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0"
+  }
+}

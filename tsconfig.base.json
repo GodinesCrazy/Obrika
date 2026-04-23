@@ -11,15 +11,21 @@
     "forceConsistentCasingInFileNames": true,
     "baseUrl": ".",
     "paths": {
-      "@obrika/domain/*": [
-        "packages/domain/src/*"
-      ],
-      "@obrika/ui/*": [
-        "packages/ui/src/*"
-      ],
-      "@obrika/config/*": [
-        "packages/config/src/*"
-      ]
+      "@obrika/config": ["./packages/config/src"],
+      "@obrika/config/*": ["./packages/config/src/*"],
+      "@obrika/domain": ["./packages/domain/src"],
+      "@obrika/domain/*": ["./packages/domain/src/*"],
+      "@obrika/eslint-config": ["./packages/eslint-config"],
+      "@obrika/eslint-config/*": ["./packages/eslint-config/*"],
+      "@obrika/testing": ["./packages/testing/src"],
+      "@obrika/testing/*": ["./packages/testing/src/*"],
+      "@obrika/tsconfig": ["./packages/tsconfig"],
+      "@obrika/types": ["./packages/types/src"],
+      "@obrika/types/*": ["./packages/types/src/*"],
+      "@obrika/ui": ["./packages/ui/src"],
+      "@obrika/ui/*": ["./packages/ui/src/*"],
+      "@obrika/utils": ["./packages/utils/src"],
+      "@obrika/utils/*": ["./packages/utils/src/*"]
     }
   }
 }

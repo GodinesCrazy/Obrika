@@ -1,0 +1,14 @@
+{
+  "extends": "@obrika/tsconfig/react",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"],
+      "@obrika/ui": ["../../packages/ui/src"],
+      "@obrika/types": ["../../packages/types/src"],
+      "@obrika/utils": ["../../packages/utils/src"]
+    }
+  },
+  "include": ["**/*.ts", "**/*.tsx"],
+  "exclude": ["node_modules"]
+}
